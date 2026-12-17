@@ -7,8 +7,8 @@ namespace WinFormsApp1
             InitializeComponent();
         }
 
-        
-private void btnCalc_Click(object sender, EventArgs e)
+
+        private void btnCalc_Click(object sender, EventArgs e)
         {
             // 宣告整數變數，用來存放商品金額、客人付款、找零金額 初始直為0
             int price = 0;
@@ -67,7 +67,21 @@ private void btnCalc_Click(object sender, EventArgs e)
             }
         }
 
-    
-        
+        private void btnclear_Click(object sender, EventArgs e)
+        {
+            // 清空商品金額輸入框的文字
+            txtPrice.Text = "";
+            // 清空客人付款輸入框的文字
+            txtPaid.Text = "";
+            // 讓找零金額標籤恢復顯示預設文字
+            lblChange.Text = "應找：0 元";
+            // 清空清單框裡的所有找零組合
+            lstDetail.Items.Clear();
+        }
+
+        private void txtPaid_TextChanged(object sender, EventArgs e)
+        {
+
+        }
     }
 }
